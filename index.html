@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Conversions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="home">
+        <header><b>Unit Conversions</b></header>
+        <nav>
+            <a href="#temperature"><button>temperature</button></a>
+            <a href="#weight"><button>weight</button></a>
+            <a href="#distance"><button>distance</button></a>
+        </nav>
+    </section>
+    <div>
+        <section id="temperature">
+            <div id="tmp">
+                <figure>
+                    <img src="./img/termo.png" alt="" width="200px">
+                    <figcaption>Celcius to Farenheit Conversion</figcaption>
+                </figure>
+                <article>
+                    <fieldset>
+                        <legend>Temperature</legend>
+                        <label for="celsius">Celsius</label>
+                        <input type="number" id="celsius">
+                        <button>Convert</button>
+                        <label for="fahrenheit">Fahrenheit</label>
+                        <input type="number" id="fahrenheit" readonly>
+                    </fieldset>
+                </article>
+                <aside>
+                    To convert celsuis to fahrenheit yourself, use this formula replacing the `C` with your temperature in celsuis: (C x 9/5) + 32
+                </aside>
+            </div>
+        </section>
+        <section id="weight">
+            <div id="wgt">
+                <figure>
+                    <img src="./img/weight.png" alt="" width="200px">
+                    <figcaption>Kilograms to Pounds Conversion</figcaption>
+                </figure>
+                <article>
+                    <fieldset>
+                        <legend>Weight</legend>
+                        <label for="kilograms">Kilograms</label>
+                        <input type="number" id="kilograms">
+                        <button>Convert</button>
+                        <label for="pounds">Pounds</label>
+                        <input type="number" id="pounds" readonly>
+                    </fieldset>
+                </article>
+                <aside>
+                    To convert kilograms to pounds yourself, use this formula replacing the `kg` with your weight in kilograms: kg x 2.205
+                </aside>
+            </div>
+        </section>
+        <section id="distance">
+            <div id="dst">
+                <figure>
+                    <img src="./img/speedo.png" alt="" width="200px">
+                    <figcaption>Kilometer to Mile Conversion</figcaption>
+                </figure>
+                <article>
+                    <fieldset>
+                        <legend>Distance</legend>
+                        <label for="kilometers">Kilometers</label>
+                        <input type="number" id="kilometers">
+                        <button>Convert</button>
+                        <label for="miles">Miles</label>
+                        <input type="number" id="miles" readonly>
+                    </fieldset>
+                </article>
+                <aside>
+                    To convert kilograms to pounds yourself, use this formula replacing the `km` with your weight in kilograms: km ÷ 1.609
+                </aside>
+            </div>
+        </section>
+        <div id="go-home">
+            <img src="./img/home.png" alt="" width="150px">
+        </div>
+        <footer>Learn more about HTML/CSS/JS as a part of INT250 CSS Framework</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
